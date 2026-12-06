@@ -1,3 +1,5 @@
+// Time complexity : O(m+n) Space complexity O(K) k=s.length+t.length 
+//refer to uncommented solution present below
 // class Solution {
 //     public boolean isAnagram(String s, String t) {
 //        if(s.length()!=t.length()){
@@ -29,7 +31,7 @@
 //     }
 // }
 
-//optimal solution
+//optimal solution Time complexity : O(m+n) Space complexity O(1)
 class Solution {
     public boolean isAnagram(String s, String t) {
        if(s.length()!=t.length()){
